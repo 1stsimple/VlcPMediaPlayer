@@ -1,0 +1,22 @@
+# Qt build output
+build-*/
+
+# Qt Creator user-specific settings
+*.pro.user
+*.pro.user.*
+
+# Generated object and intermediate files
+*.o
+*.obj
+*.moc
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# IDE and OS metadata
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
